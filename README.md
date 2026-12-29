@@ -5,12 +5,23 @@
 This repository contains various artifacts from a number of demos.
 Checkout https://johnsavill.com for associated videos.
 
-## Markdown sample
+## Information
 
-- **Bold text**
-- *Italic text*
-- [A link](https://example.com)
+- The **most** used content is listed in the table below. [johnsavill.com](https://johnsavill.com) is the main content site.
+- *Thank you*
+
+| Folder | Content |
+|---|---|
+| AI | AI demos and response examples |
+| AZCLI | Azure CLI overview scripts |
+| AzureAD | Microsoft Entra ID and Azure AD examples |
+| AzureVarious | Miscellaneous Azure examples |
+| Bicep | Bicep infrastructure templates |
+| Docker | Docker demonstrations |
+| PowerShellStuff | PowerShell scripts and utilities |
+| Python | Python examples and tutorials |
+| Whiteboards | YouTube video whiteboards |
 
 ```powershell
-Write-Output "Hello from Markdown"
+Write-Output "Hello from Readme"
 ```
